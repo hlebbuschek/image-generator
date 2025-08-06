@@ -7,24 +7,24 @@
   font-family: "Inter", sans-serif;
 }
 :root {
-  --color-primary: #5c56e1;
-  --color-primary-dark: #5b21b6;
-  --color-accent: #8b5cf6;
+  --color-primary: #56d1e1;
+  --color-primary-dark: #21b1b6;
+  --color-accent: #5cecf6;
   --color-card: #ffffff;
-  --color-input: #f1f1ff;
-  --color-text: #09090e;
-  --color-placeholder: #5c5a87;
+  --color-input: #f1ffff;
+  --color-text: #090d0e;
+  --color-placeholder: #5a7e87;
   --color-border: #d4d4ed;
-  --color-gradient: linear-gradient(135deg, #5c56e1, #8b5cf6);
+  --color-gradient: linear-gradient(135deg, #56d1e1, #5cf1f6);
 }
 body.dark-theme {
   --color-card: #1e293b;
   --color-input: #141b2d;
   --color-text: #f3f4f6;
-  --color-placeholder: #a3b6dc;
-  --color-border: #334155;
+  --color-placeholder: #a3d4dc;
+  --color-border: #335055;
   background: var(--color-card);
-  background-image: radial-gradient(circle at 15% 50% rgba(99, 102, 241, 0.15) 0%, transparent 35%), radial-gradient(circle at 85% 30% rgba(139, 92, 246, 0.15) 0% transparent 35%), radial-gradient(circle at 50% 80% rgba(99, 102, 241, 0.1) 0% transparent 40%);
+  background-image: radial-gradient(circle at 15% 50% rgba(99, 201, 241, 0.15) 0%, transparent 35%), radial-gradient(circle at 85% 30% rgba(92, 228, 246, 0.15) 0% transparent 35%), radial-gradient(circle at 50% 80% rgba(99, 184, 241, 0.1) 0% transparent 40%);
 }
 body {
   display: flex;
@@ -33,7 +33,7 @@ body {
   min-height: 100vh;
   padding: 15px;
   color: var(--color-text);
-  background: linear-gradient(#E9E9FF, #C8C7FF);
+  background: linear-gradient(#e9f9ff, #adefff);
 }
 .container {
   width: 900px;
